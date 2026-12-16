@@ -1,0 +1,2 @@
+2026-12-16T08:00:00Z INFO auth_attempt user=demo_user nik=3171010101010001
+2026-12-16T08:00:02Z WARN auth_debug password=demo_raw_log_pass
