@@ -1,5 +1,7 @@
 # RUU KKS & UU PDP Cyber-Readiness Self-Audit CLI
 
+[![CI](https://github.com/nazaa-arch/ruu-kks-uupdp-cyber-audit-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ruu-kks-uupdp-cyber-audit-cli/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Zero-dependency Python CLI for auditing startup repositories, configurations, and TLS endpoints against foundational **RUU KKS** (*Rancangan Undang-Undang Keamanan dan Ketahanan Siber*) and **UU PDP** (*UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi*) readiness controls.
 
 Built entirely with the **Python 3.10+ standard library**—no `pip install` or third-party runtime dependencies required.
