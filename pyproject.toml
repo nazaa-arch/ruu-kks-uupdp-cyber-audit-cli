@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ruu-kks-uupdp-cyber-audit-cli"
-version = "0.1.0"
+version = "1.0.0"
 description = "Zero-dependency Python CLI auditing startup configs for RUU KKS & UU PDP cyber readiness (TLS, secrets, incident logs)."
 readme = "README.md"
 license = { file = "LICENSE" }
